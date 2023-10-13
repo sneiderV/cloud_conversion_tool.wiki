@@ -60,3 +60,8 @@ debe proveer el identificador de la tarea y el token de autenticación para real
 ### Modelo despliegue
 ![modelo-despliegue drawio](https://github.com/sneiderV/cloud_conversion_tool/assets/1879188/4356ef96-3021-444d-82e6-4338fb4f92f2)
 
+***
+
+### Modelo componentes
+![modelo-componentes drawio](https://github.com/sneiderV/cloud_conversion_tool/assets/1879188/413b5b3e-98fd-4947-826f-5d71ff5308c5)
+
