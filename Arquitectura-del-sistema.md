@@ -49,3 +49,6 @@ debe proveer el identificador de la tarea y el token de autenticación para real
 
 ### Modelo de contexto
 ![modelo-contexto drawio](https://github.com/sneiderV/cloud_conversion_tool/assets/1879188/fac5cc4b-989b-4de9-8fc1-bc89d5983556)
+
+### Modelo de clases
+![modelo-clases-2 drawio](https://github.com/sneiderV/cloud_conversion_tool/assets/1879188/8c2ba56d-b9b2-4825-bd6e-a55419f1073f)
