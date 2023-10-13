@@ -58,7 +58,7 @@ debe proveer el identificador de la tarea y el token de autenticación para real
 ***
 
 ### Modelo despliegue
-![modelo-despliegue drawio](https://github.com/sneiderV/cloud_conversion_tool/assets/1879188/4356ef96-3021-444d-82e6-4338fb4f92f2)
+![modelo-despliegue drawio](https://github.com/sneiderV/cloud_conversion_tool/assets/1879188/13e8fa6a-42ed-4343-8631-4618e51947f8)
 
 ***
 
