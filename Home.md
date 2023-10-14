@@ -14,5 +14,14 @@
 
 * [Arquitectura inicial - BackEnd](Arquitectura-del-sistema)
 
+## Reglas de trabajo
+* Ser puntual a la reunión de los lunes
+* Tener una idea de la entrega de la semana antes de la reunión del lunes
+* Medio de comunicación por Slack
+* Tratar de terminar el trabajo grupal de la semana a más tardar el viernes
+* Pedir ayuda al equipo si has estado estancado en un problema por mas de 1 hora
+* Daily meeting para revisar avances (15 min)
+* Seguimiento asincrónico por slack de las tareas asignadas
+
 
 
