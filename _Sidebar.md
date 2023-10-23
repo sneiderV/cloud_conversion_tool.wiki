@@ -4,4 +4,4 @@
 * [Documentación de la información](Documentacion-informacion)
 * [Ejecución de la aplicación](Ejecucion)
 * [Demo](https://www.canva.com/design/DAFx3poFmkc/CdUHNyewScI0eBimbfxxjg/edit?utm_content=DAFx3poFmkc&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
-* [Plan de pruebas](Plan-de-pruebas)
+* [Plan de pruebas](https://github.com/sneiderV/cloud_conversion_tool/files/13064912/Escenario.y.Pruebas.de.Estres.API.REST.y.Batch.pdf)
