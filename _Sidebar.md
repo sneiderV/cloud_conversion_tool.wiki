@@ -11,7 +11,7 @@
 * [Migración a la nube](Migración-a-la-nube)
 * [Escenario y Pruebas de Estrés API REST y Batch](https://github.com/sneiderV/cloud_conversion_tool/files/13199914/Escenario.y.Pruebas.de.Estres.API.REST.y.Batch.pdf)
 * [Arquitectura, consideraciones y conclusiones](https://uniandes-my.sharepoint.com/:b:/g/personal/e_velandia2164_uniandes_edu_co/Ec8ONRXykXxCm3sj2z47MRUB6op5__phExLRnsaaytybQg?e=plDEZV)
-* [Vídeo Migración + Plan de Pruebas](Videos)
+* [Vídeo Migración + Plan de Pruebas](Video)
 
 
 
