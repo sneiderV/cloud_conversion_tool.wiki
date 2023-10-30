@@ -1,7 +1,7 @@
 # Arquitectura
 
 
-## Arquitectura de despliegue (original con Docker)
+## Arquitectura de despliegue
 
 ![image](https://github.com/sneiderV/cloud_conversion_tool/assets/1879188/b99e44a2-34c3-44e6-9437-d50bea6c1ea5)
 
