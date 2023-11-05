@@ -13,5 +13,10 @@
 * [Arquitectura, consideraciones y conclusiones](https://uniandes-my.sharepoint.com/:b:/g/personal/e_velandia2164_uniandes_edu_co/Ec8ONRXykXxCm3sj2z47MRUB6op5__phExLRnsaaytybQg?e=plDEZV)
 * [Vídeo Migración + Plan de Pruebas](Video)
 
+### Entrega 3
+* Escenario y Pruebas de Estrés API REST y Batch
+* Arquitectura, consideraciones y conclusiones (Capa Web)
+* Plan de Pruebas
+
 
 
