@@ -16,7 +16,7 @@
 ### Entrega 3
 * [Escenario y Pruebas de Estrés API REST y Batch](https://uniandes-my.sharepoint.com/:b:/g/personal/e_velandia2164_uniandes_edu_co/EdxoWvOzylxHoCaxoTsbS08BkvzthCNl3p4yRm9sZXabbw?e=dqWPcp)
 * Arquitectura, consideraciones y conclusiones (Capa Web)
-* Video demostración de la nueva arquitectura (https://www.youtube.com/watch?v=AZWCCFSeUvM)
+* Video demostración de la nueva arquitectura(https://www.youtube.com/watch?v=AZWCCFSeUvM)
 * [Código de la aplicación](https://github.com/sneiderV/cloud_conversion_tool/tree/cgp/entrega-2)
 
 
