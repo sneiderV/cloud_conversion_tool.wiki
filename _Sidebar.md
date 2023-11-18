@@ -23,6 +23,6 @@
 * Escenario y Pruebas de Estrés API REST y Batch
 * [Arquitectura, consideraciones y conclusiones (Capa Worker)](https://github.com/sneiderV/cloud_conversion_tool/files/13401536/Arquitectura.conclusiones.y.consideraciones.pdf)
 )
-* Video demostración de la nueva arquitectura
+* [Video demostración de la nueva arquitectura](https://youtu.be/SeQhrXyqqxY)
 * [Código de la aplicación](https://github.com/sneiderV/cloud_conversion_tool/tree/gcp/entrega-4)
 
