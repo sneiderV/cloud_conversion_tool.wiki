@@ -21,9 +21,7 @@
 
 ### Entrega 4
 * [Escenario y Pruebas de Estrés API REST y Batch](https://github.com/sneiderV/cloud_conversion_tool/files/13401889/Escenario.y.Pruebas.de.Estres.API.REST.y.Batch.pdf)
-
 * [Arquitectura, consideraciones y conclusiones (Capa Worker)](https://github.com/sneiderV/cloud_conversion_tool/files/13401536/Arquitectura.conclusiones.y.consideraciones.pdf)
-)
 * [Video demostración de la nueva arquitectura](https://youtu.be/SeQhrXyqqxY)
 * [Código de la aplicación](https://github.com/sneiderV/cloud_conversion_tool/tree/gcp/entrega-4)
 
