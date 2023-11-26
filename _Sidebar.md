@@ -25,3 +25,9 @@
 * [Video demostración de la nueva arquitectura](https://youtu.be/SeQhrXyqqxY)
 * [Código de la aplicación](https://github.com/sneiderV/cloud_conversion_tool/tree/gcp/entrega-4)
 
+### Entrega 5
+* [Escenario y Pruebas de Estrés API REST y Batch]()
+* [Arquitectura, consideraciones y conclusiones (Capa Worker)]()
+* [Video demostración de la nueva arquitectura]()
+* [Código de la aplicación](https://github.com/sneiderV/cloud_conversion_tool/tree/gcp/entrega-5)
+
